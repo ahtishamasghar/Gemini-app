@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Gemini Web</string>
+    <string name="tagline">A simple way to open Gemini.</string>
+    <string name="return_message">If the page didn’t load, check your connection and try again in your browser.</string>
+    <string name="no_browser">No compatible browser was found. Install or enable Chrome or another browser that supports Custom Tabs, then try again.</string>
+    <string name="browser_unavailable">The browser could not be opened. Enable or update a compatible browser, then try again.</string>
+    <string name="open_gemini">Open Gemini</string>
+</resources>
